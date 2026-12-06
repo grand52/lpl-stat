@@ -3,26 +3,20 @@
     {
       "user_id": "747505552",
       "name": "areyoufuckintranchik",
-      "elo": 1328,
-      "games": 223
-    },
-    {
-      "user_id": "975995221",
-      "name": "zaali_916",
       "elo": 1320,
-      "games": 495
+      "games": 231
     },
     {
       "user_id": "5529304031",
       "name": "muxtarkotak5as",
-      "elo": 1308,
-      "games": 452
+      "elo": 1312,
+      "games": 458
     },
     {
-      "user_id": "6090184809",
-      "name": "younke_killer",
-      "elo": 1290,
-      "games": 409
+      "user_id": "975995221",
+      "name": "zaali_916",
+      "elo": 1305,
+      "games": 497
     },
     {
       "user_id": "1326782866",
@@ -31,10 +25,16 @@
       "games": 331
     },
     {
+      "user_id": "6090184809",
+      "name": "younke_killer",
+      "elo": 1281,
+      "games": 419
+    },
+    {
       "user_id": "7337285291",
       "name": "steatv",
-      "elo": 1262,
-      "games": 492
+      "elo": 1271,
+      "games": 500
     },
     {
       "user_id": "606873629",
@@ -43,22 +43,28 @@
       "games": 309
     },
     {
-      "user_id": "1837052908",
-      "name": "freshl7",
-      "elo": 1237,
-      "games": 313
-    },
-    {
       "user_id": "1241218984",
       "name": "asensibleboy",
       "elo": 1231,
       "games": 167
     },
     {
+      "user_id": "1837052908",
+      "name": "freshl7",
+      "elo": 1227,
+      "games": 319
+    },
+    {
       "user_id": "404396984",
       "name": "onvamnemihaaa",
-      "elo": 1214,
-      "games": 152
+      "elo": 1222,
+      "games": 158
+    },
+    {
+      "user_id": "5791756295",
+      "name": "zevc17",
+      "elo": 1189,
+      "games": 63
     },
     {
       "user_id": "6904583038",
@@ -67,40 +73,34 @@
       "games": 260
     },
     {
+      "user_id": "5495842140",
+      "name": "kalax237",
+      "elo": 1179,
+      "games": 167
+    },
+    {
+      "user_id": "8781003426",
+      "name": "zhasik9",
+      "elo": 1178,
+      "games": 108
+    },
+    {
       "user_id": "6387547351",
       "name": "nunezly",
       "elo": 1171,
       "games": 94
     },
     {
-      "user_id": "5791756295",
-      "name": "zevc17",
-      "elo": 1171,
-      "games": 59
-    },
-    {
       "user_id": "6397039221",
       "name": "miqo313",
-      "elo": 1168,
-      "games": 155
+      "elo": 1169,
+      "games": 163
     },
     {
-      "user_id": "1188889456",
-      "name": "s4ber7",
-      "elo": 1164,
-      "games": 364
-    },
-    {
-      "user_id": "8781003426",
-      "name": "zhasik9",
-      "elo": 1162,
-      "games": 104
-    },
-    {
-      "user_id": "1288805443",
-      "name": "vla_di4ok",
-      "elo": 1159,
-      "games": 110
+      "user_id": "1983464929",
+      "name": "sosik18",
+      "elo": 1163,
+      "games": 124
     },
     {
       "user_id": "5623147689",
@@ -121,22 +121,28 @@
       "games": 99
     },
     {
-      "user_id": "1390464798",
-      "name": "adolfken",
-      "elo": 1151,
-      "games": 362
-    },
-    {
-      "user_id": "1983464929",
-      "name": "sosik18",
-      "elo": 1149,
-      "games": 112
-    },
-    {
       "user_id": "1480258437",
       "name": "sevandrik",
       "elo": 1147,
       "games": 321
+    },
+    {
+      "user_id": "1390464798",
+      "name": "adolfken",
+      "elo": 1147,
+      "games": 364
+    },
+    {
+      "user_id": "1288805443",
+      "name": "vla_di4ok",
+      "elo": 1145,
+      "games": 120
+    },
+    {
+      "user_id": "1188889456",
+      "name": "s4ber7",
+      "elo": 1141,
+      "games": 366
     },
     {
       "user_id": "7038418535",
@@ -157,34 +163,10 @@
       "games": 179
     },
     {
-      "user_id": "5495842140",
-      "name": "kalax237",
-      "elo": 1119,
-      "games": 157
-    },
-    {
-      "user_id": "8201093432",
-      "name": "nqtlas",
-      "elo": 1115,
-      "games": 362
-    },
-    {
       "user_id": "1636479595",
       "name": "ssshhym",
       "elo": 1115,
       "games": 36
-    },
-    {
-      "user_id": "1753511136",
-      "name": "crystalw1zard",
-      "elo": 1110,
-      "games": 157
-    },
-    {
-      "user_id": "1324899380",
-      "name": "pedri_best_cm8",
-      "elo": 1109,
-      "games": 75
     },
     {
       "user_id": "6247982353",
@@ -217,6 +199,18 @@
       "games": 134
     },
     {
+      "user_id": "7901430350",
+      "name": "roman_543",
+      "elo": 1102,
+      "games": 107
+    },
+    {
+      "user_id": "8201093432",
+      "name": "nqtlas",
+      "elo": 1097,
+      "games": 370
+    },
+    {
       "user_id": "693304510",
       "name": "serghe1ko",
       "elo": 1094,
@@ -235,16 +229,22 @@
       "games": 29
     },
     {
-      "user_id": "7901430350",
-      "name": "roman_543",
-      "elo": 1089,
-      "games": 97
+      "user_id": "1753511136",
+      "name": "crystalw1zard",
+      "elo": 1087,
+      "games": 159
     },
     {
       "user_id": "5944314187",
       "name": "moazhmed1",
       "elo": 1084,
       "games": 21
+    },
+    {
+      "user_id": "9098025798",
+      "name": "b1auteam_456",
+      "elo": 1082,
+      "games": 160
     },
     {
       "user_id": "5078493420",
@@ -265,16 +265,16 @@
       "games": 31
     },
     {
-      "user_id": "1950480511",
-      "name": "araratfrfr",
-      "elo": 1079,
-      "games": 148
-    },
-    {
       "user_id": "5438588657",
       "name": "onvamnevsaplayer",
       "elo": 1079,
       "games": 66
+    },
+    {
+      "user_id": "1044036818",
+      "name": "luvtwq",
+      "elo": 1076,
+      "games": 113
     },
     {
       "user_id": "5869828672",
@@ -289,10 +289,22 @@
       "games": 30
     },
     {
+      "user_id": "7114302211",
+      "name": "nihi1us",
+      "elo": 1068,
+      "games": 262
+    },
+    {
       "user_id": "8537498568",
       "name": "forsociopathh",
       "elo": 1067,
       "games": 205
+    },
+    {
+      "user_id": "1324899380",
+      "name": "pedri_best_cm8",
+      "elo": 1065,
+      "games": 85
     },
     {
       "user_id": "6978431054",
@@ -319,16 +331,16 @@
       "games": 55
     },
     {
-      "user_id": "7114302211",
-      "name": "nihi1us",
-      "elo": 1060,
-      "games": 252
-    },
-    {
       "user_id": "5591692185",
       "name": "n_yahyo",
       "elo": 1060,
       "games": 49
+    },
+    {
+      "user_id": "1950480511",
+      "name": "araratfrfr",
+      "elo": 1059,
+      "games": 158
     },
     {
       "user_id": "723495486",
@@ -347,12 +359,6 @@
       "name": "shb702vv",
       "elo": 1054,
       "games": 36
-    },
-    {
-      "user_id": "1044036818",
-      "name": "luvtwq",
-      "elo": 1051,
-      "games": 105
     },
     {
       "user_id": "8345007035",
@@ -389,12 +395,6 @@
       "name": "sh9ro_1701",
       "elo": 1045,
       "games": 27
-    },
-    {
-      "user_id": "6864927226",
-      "name": "sviterson",
-      "elo": 1043,
-      "games": 140
     },
     {
       "user_id": "6395834974",
@@ -439,12 +439,6 @@
       "games": 270
     },
     {
-      "user_id": "9098025798",
-      "name": "b1auteam_456",
-      "elo": 1036,
-      "games": 154
-    },
-    {
       "user_id": "8708960374",
       "name": "zeminoy",
       "elo": 1035,
@@ -473,12 +467,6 @@
       "name": "lyalyalya697",
       "elo": 1033,
       "games": 39
-    },
-    {
-      "user_id": "6375245430",
-      "name": "maestroov",
-      "elo": 1033,
-      "games": 37
     },
     {
       "user_id": "713730631",
@@ -515,6 +503,12 @@
       "name": "hermanito71",
       "elo": 1026,
       "games": 36
+    },
+    {
+      "user_id": "6375245430",
+      "name": "maestroov",
+      "elo": 1025,
+      "games": 39
     },
     {
       "user_id": "7324562483",
@@ -599,6 +593,12 @@
       "name": "muradhig",
       "elo": 1016,
       "games": 147
+    },
+    {
+      "user_id": "1269857110",
+      "name": "mishanyomg",
+      "elo": 1016,
+      "games": 22
     }
   ],
   "vsa": [
@@ -741,5 +741,5 @@
       "games": 10
     }
   ],
-  "updated": "2026-12-05T00:00:04.549518+00:00"
+  "updated": "2026-12-06T00:00:08.377325+00:00"
 }
