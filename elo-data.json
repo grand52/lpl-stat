@@ -9,14 +9,14 @@
     {
       "user_id": "5529304031",
       "name": "muxtarkotak5as",
-      "elo": 1305,
-      "games": 484
+      "elo": 1291,
+      "games": 488
     },
     {
       "user_id": "1326782866",
       "name": "artem228030",
       "elo": 1289,
-      "games": 359
+      "games": 361
     },
     {
       "user_id": "7337285291",
@@ -79,6 +79,12 @@
       "games": 168
     },
     {
+      "user_id": "1188889456",
+      "name": "s4ber7",
+      "elo": 1208,
+      "games": 404
+    },
+    {
       "user_id": "6397039221",
       "name": "miqo313",
       "elo": 1207,
@@ -91,12 +97,6 @@
       "games": 148
     },
     {
-      "user_id": "1188889456",
-      "name": "s4ber7",
-      "elo": 1189,
-      "games": 402
-    },
-    {
       "user_id": "6387547351",
       "name": "nunezly",
       "elo": 1171,
@@ -107,6 +107,12 @@
       "name": "vla_di4ok",
       "elo": 1171,
       "games": 128
+    },
+    {
+      "user_id": "1950480511",
+      "name": "araratfrfr",
+      "elo": 1162,
+      "games": 186
     },
     {
       "user_id": "5720190826",
@@ -145,16 +151,10 @@
       "games": 321
     },
     {
-      "user_id": "7114302211",
-      "name": "nihi1us",
+      "user_id": "5495842140",
+      "name": "kalax237",
       "elo": 1145,
-      "games": 290
-    },
-    {
-      "user_id": "1950480511",
-      "name": "araratfrfr",
-      "elo": 1139,
-      "games": 184
+      "games": 197
     },
     {
       "user_id": "1429077591",
@@ -169,16 +169,10 @@
       "games": 24
     },
     {
-      "user_id": "6278978524",
-      "name": "lokomotiv_fclm",
-      "elo": 1131,
-      "games": 306
-    },
-    {
-      "user_id": "5495842140",
-      "name": "kalax237",
-      "elo": 1121,
-      "games": 195
+      "user_id": "7114302211",
+      "name": "nihi1us",
+      "elo": 1122,
+      "games": 292
     },
     {
       "user_id": "9098025798",
@@ -191,6 +185,12 @@
       "name": "ssshhym",
       "elo": 1115,
       "games": 36
+    },
+    {
+      "user_id": "6278978524",
+      "name": "lokomotiv_fclm",
+      "elo": 1112,
+      "games": 310
     },
     {
       "user_id": "6247982353",
@@ -253,12 +253,6 @@
       "games": 73
     },
     {
-      "user_id": "8201093432",
-      "name": "nqtlas",
-      "elo": 1080,
-      "games": 398
-    },
-    {
       "user_id": "386839714",
       "name": "tekstilhik",
       "elo": 1080,
@@ -281,6 +275,12 @@
       "name": "cr7_suuuuuuuuuuu7",
       "elo": 1071,
       "games": 30
+    },
+    {
+      "user_id": "8201093432",
+      "name": "nqtlas",
+      "elo": 1070,
+      "games": 400
     },
     {
       "user_id": "8537498568",
@@ -741,5 +741,5 @@
       "games": 10
     }
   ],
-  "updated": "2026-12-18T00:00:05.223774+00:00"
+  "updated": "2026-12-19T00:00:05.068782+00:00"
 }
