@@ -3,7 +3,7 @@
     {
       "user_id": "747505552",
       "name": "areyoufuckintranchik",
-      "elo": 1353,
+      "elo": 1349,
       "games": 249
     },
     {
@@ -15,19 +15,19 @@
     {
       "user_id": "1326782866",
       "name": "artem228030",
-      "elo": 1295,
+      "elo": 1296,
       "games": 370
     },
     {
       "user_id": "7337285291",
       "name": "steatv",
-      "elo": 1289,
+      "elo": 1291,
       "games": 535
     },
     {
       "user_id": "6090184809",
       "name": "younke_killer",
-      "elo": 1259,
+      "elo": 1258,
       "games": 442
     },
     {
@@ -43,16 +43,22 @@
       "games": 281
     },
     {
-      "user_id": "1983464929",
-      "name": "sosik18",
-      "elo": 1234,
-      "games": 159
-    },
-    {
       "user_id": "1837052908",
       "name": "freshl7",
-      "elo": 1233,
+      "elo": 1234,
       "games": 364
+    },
+    {
+      "user_id": "975995221",
+      "name": "zaali_916",
+      "elo": 1233,
+      "games": 538
+    },
+    {
+      "user_id": "1983464929",
+      "name": "sosik18",
+      "elo": 1233,
+      "games": 159
     },
     {
       "user_id": "1241218984",
@@ -65,12 +71,6 @@
       "name": "onvamnemihaaa",
       "elo": 1226,
       "games": 178
-    },
-    {
-      "user_id": "975995221",
-      "name": "zaali_916",
-      "elo": 1223,
-      "games": 538
     },
     {
       "user_id": "8781003426",
@@ -105,7 +105,7 @@
     {
       "user_id": "1288805443",
       "name": "vla_di4ok",
-      "elo": 1177,
+      "elo": 1174,
       "games": 135
     },
     {
@@ -117,7 +117,7 @@
     {
       "user_id": "5573711839",
       "name": "willamsfire",
-      "elo": 1156,
+      "elo": 1157,
       "games": 249
     },
     {
@@ -153,7 +153,7 @@
     {
       "user_id": "1950480511",
       "name": "araratfrfr",
-      "elo": 1147,
+      "elo": 1146,
       "games": 190
     },
     {
@@ -163,21 +163,21 @@
       "games": 24
     },
     {
-      "user_id": "5720190826",
-      "name": "amirgunner",
-      "elo": 1124,
-      "games": 202
-    },
-    {
       "user_id": "5495842140",
       "name": "kalax237",
-      "elo": 1123,
+      "elo": 1124,
       "games": 206
+    },
+    {
+      "user_id": "5720190826",
+      "name": "amirgunner",
+      "elo": 1123,
+      "games": 202
     },
     {
       "user_id": "7114302211",
       "name": "nihi1us",
-      "elo": 1122,
+      "elo": 1121,
       "games": 292
     },
     {
@@ -231,7 +231,7 @@
     {
       "user_id": "912823343",
       "name": "gh0stfacer",
-      "elo": 1089,
+      "elo": 1088,
       "games": 86
     },
     {
@@ -267,7 +267,7 @@
     {
       "user_id": "1753511136",
       "name": "crystalw1zard",
-      "elo": 1078,
+      "elo": 1077,
       "games": 197
     },
     {
@@ -291,14 +291,8 @@
     {
       "user_id": "7483621589",
       "name": "acujan",
-      "elo": 1064,
+      "elo": 1065,
       "games": 91
-    },
-    {
-      "user_id": "785963986",
-      "name": "lizolil",
-      "elo": 1063,
-      "games": 142
     },
     {
       "user_id": "6978431054",
@@ -337,6 +331,12 @@
       "games": 49
     },
     {
+      "user_id": "785963986",
+      "name": "lizolil",
+      "elo": 1057,
+      "games": 146
+    },
+    {
       "user_id": "723495486",
       "name": "ls1428",
       "elo": 1056,
@@ -363,7 +363,7 @@
     {
       "user_id": "5791756295",
       "name": "zevc17",
-      "elo": 1050,
+      "elo": 1049,
       "games": 77
     },
     {
@@ -550,7 +550,7 @@
       "user_id": "1033239961",
       "name": "WojDoo",
       "elo": 1021,
-      "games": 2
+      "games": 4
     },
     {
       "user_id": "2030473507",
@@ -589,16 +589,16 @@
       "games": 11
     },
     {
-      "user_id": "7069137817",
-      "name": "nicopisilli",
-      "elo": 1018,
-      "games": 4
-    },
-    {
       "user_id": "5481813937",
       "name": "styooopp",
       "elo": 1017,
       "games": 4
+    },
+    {
+      "user_id": "6348792695",
+      "name": "muradhig",
+      "elo": 1016,
+      "games": 147
     }
   ],
   "vsa": [
@@ -741,5 +741,5 @@
       "games": 10
     }
   ],
-  "updated": "2026-12-21T00:00:04.561353+00:00"
+  "updated": "2026-12-22T00:00:05.028758+00:00"
 }
