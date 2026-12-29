@@ -9,8 +9,8 @@
     {
       "user_id": "5529304031",
       "name": "muxtarkotak5as",
-      "elo": 1329,
-      "games": 515
+      "elo": 1322,
+      "games": 521
     },
     {
       "user_id": "1326782866",
@@ -22,7 +22,7 @@
       "user_id": "7337285291",
       "name": "steatv",
       "elo": 1288,
-      "games": 545
+      "games": 549
     },
     {
       "user_id": "6090184809",
@@ -43,28 +43,22 @@
       "games": 281
     },
     {
-      "user_id": "1429077591",
-      "name": "latviyske_pivo",
-      "elo": 1247,
-      "games": 156
-    },
-    {
-      "user_id": "1983464929",
-      "name": "sosik18",
-      "elo": 1239,
-      "games": 167
+      "user_id": "1837052908",
+      "name": "freshl7",
+      "elo": 1249,
+      "games": 382
     },
     {
       "user_id": "1390464798",
       "name": "adolfken",
-      "elo": 1238,
-      "games": 419
+      "elo": 1241,
+      "games": 421
     },
     {
-      "user_id": "1837052908",
-      "name": "freshl7",
-      "elo": 1237,
-      "games": 380
+      "user_id": "1429077591",
+      "name": "latviyske_pivo",
+      "elo": 1235,
+      "games": 158
     },
     {
       "user_id": "1241218984",
@@ -79,6 +73,12 @@
       "games": 546
     },
     {
+      "user_id": "1983464929",
+      "name": "sosik18",
+      "elo": 1229,
+      "games": 171
+    },
+    {
       "user_id": "404396984",
       "name": "onvamnemihaaa",
       "elo": 1226,
@@ -91,16 +91,16 @@
       "games": 132
     },
     {
+      "user_id": "1188889456",
+      "name": "s4ber7",
+      "elo": 1207,
+      "games": 416
+    },
+    {
       "user_id": "6397039221",
       "name": "miqo313",
       "elo": 1201,
       "games": 182
-    },
-    {
-      "user_id": "1188889456",
-      "name": "s4ber7",
-      "elo": 1193,
-      "games": 412
     },
     {
       "user_id": "1288805443",
@@ -571,6 +571,12 @@
       "games": 91
     },
     {
+      "user_id": "7901430350",
+      "name": "roman_543",
+      "elo": 1019,
+      "games": 137
+    },
+    {
       "user_id": "7686172448",
       "name": "flexlly",
       "elo": 1019,
@@ -593,12 +599,6 @@
       "name": "styooopp",
       "elo": 1017,
       "games": 4
-    },
-    {
-      "user_id": "6348792695",
-      "name": "muradhig",
-      "elo": 1016,
-      "games": 147
     }
   ],
   "vsa": [
@@ -741,5 +741,5 @@
       "games": 10
     }
   ],
-  "updated": "2026-12-28T00:00:04.781908+00:00"
+  "updated": "2026-12-29T00:00:04.570515+00:00"
 }
