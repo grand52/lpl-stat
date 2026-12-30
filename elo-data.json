@@ -15,14 +15,14 @@
     {
       "user_id": "1326782866",
       "name": "artem228030",
-      "elo": 1298,
-      "games": 378
+      "elo": 1318,
+      "games": 380
     },
     {
       "user_id": "7337285291",
       "name": "steatv",
-      "elo": 1288,
-      "games": 549
+      "elo": 1290,
+      "games": 551
     },
     {
       "user_id": "6090184809",
@@ -55,28 +55,10 @@
       "games": 421
     },
     {
-      "user_id": "1429077591",
-      "name": "latviyske_pivo",
-      "elo": 1235,
-      "games": 158
-    },
-    {
       "user_id": "1241218984",
       "name": "asensibleboy",
       "elo": 1231,
       "games": 167
-    },
-    {
-      "user_id": "975995221",
-      "name": "zaali_916",
-      "elo": 1230,
-      "games": 546
-    },
-    {
-      "user_id": "1983464929",
-      "name": "sosik18",
-      "elo": 1229,
-      "games": 171
     },
     {
       "user_id": "404396984",
@@ -85,16 +67,34 @@
       "games": 178
     },
     {
+      "user_id": "1188889456",
+      "name": "s4ber7",
+      "elo": 1225,
+      "games": 422
+    },
+    {
+      "user_id": "975995221",
+      "name": "zaali_916",
+      "elo": 1222,
+      "games": 552
+    },
+    {
+      "user_id": "1983464929",
+      "name": "sosik18",
+      "elo": 1222,
+      "games": 171
+    },
+    {
       "user_id": "8781003426",
       "name": "zhasik9",
       "elo": 1214,
       "games": 132
     },
     {
-      "user_id": "1188889456",
-      "name": "s4ber7",
-      "elo": 1207,
-      "games": 416
+      "user_id": "1429077591",
+      "name": "latviyske_pivo",
+      "elo": 1210,
+      "games": 162
     },
     {
       "user_id": "6397039221",
@@ -307,6 +307,12 @@
       "games": 8
     },
     {
+      "user_id": "785963986",
+      "name": "lizolil",
+      "elo": 1062,
+      "games": 156
+    },
+    {
       "user_id": "7844139549",
       "name": "Happy_or_Sad_Ar",
       "elo": 1062,
@@ -335,12 +341,6 @@
       "name": "n_yahyo",
       "elo": 1060,
       "games": 49
-    },
-    {
-      "user_id": "785963986",
-      "name": "lizolil",
-      "elo": 1058,
-      "games": 154
     },
     {
       "user_id": "723495486",
@@ -741,5 +741,5 @@
       "games": 10
     }
   ],
-  "updated": "2026-12-29T00:00:04.570515+00:00"
+  "updated": "2026-12-30T00:00:04.549996+00:00"
 }
